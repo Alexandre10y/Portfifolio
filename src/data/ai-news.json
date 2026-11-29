@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-11-28T16:27:55.446Z",
+  "updatedAt": "2026-11-29T16:35:28.961Z",
   "posts": [
+    {
+      "id": "radar-2026-11-29-aHR0cHM6Ly",
+      "title": "Startup indiana de IA Rocket encerra operações após perda de investimento",
+      "summary": "A startup indiana Rocket, desenvolvida como concorrente de ferramentas de código como Replit e Lovable, anunciou o encerramento definitivo de suas atividades. A decisão ocorreu após investidores cancelarem uma rodada de aportes financeiros previamente planejada, deixando a empresa sem caixa suficiente. O encerramento surpreende o mercado tech, visto que a startup contava com o apoio de gigantes como Accel e Salesforce Ventures.",
+      "image": "/images/radar-ia/post-2026-11-29.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "publishedAt": "2026-11-29",
+      "tags": [
+        "Inteligência Artificial",
+        "Startups"
+      ]
+    },
     {
       "id": "radar-2026-11-28-aHR0cHM6Ly",
       "title": "Além da Segurança Nacional: Sakana AI Quer Impulsionar a Indústria Japonesa com IA Nativa",
@@ -220,19 +233,6 @@
       "tags": [
         "Nvidia",
         "Inteligência Artificial"
-      ]
-    },
-    {
-      "id": "radar-2026-11-11-aHR0cHM6Ly",
-      "title": "Databricks inova com IA que revela a realidade operacional para a liderança",
-      "summary": "O CEO da Databricks, Ali Ghodsi, implementou o agente de IA 'Genie' para obter insights transparentes sobre desafios operacionais em sua organização global. A tecnologia atua como um filtro analítico, permitindo que a liderança identifique gargalos e problemas internos que nem sempre são comunicados pelos colaboradores.",
-      "image": "/images/radar-ia/post-2026-11-11.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/",
-      "publishedAt": "2026-11-11",
-      "tags": [
-        "Inteligência Artificial",
-        "Gestão de Dados"
       ]
     }
   ]
