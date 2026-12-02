@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-11-30T20:41:02.514Z",
+  "updatedAt": "2026-12-02T05:07:38.796Z",
   "posts": [
+    {
+      "id": "radar-2026-12-01-aHR0cHM6Ly",
+      "title": "Os bastidores da crise na Nvidia: o caso Jensen Huang",
+      "summary": "Uma linha do tempo detalhada revela os desdobramentos da polêmica renúncia e subsequente recondução de Jensen Huang ao cargo de CEO da Nvidia. O caso destaca momentos críticos de governança corporativa que impactaram a trajetória da gigante dos semicondutores.",
+      "image": "https://image.pollinations.ai/prompt/Modern%20corporate%20glass%20office%20building%20with%20abstract%20digital%20neural%20network%20glowing%20in%20the%20background%2C%20cinematic%20lighting%2C%20high%20tech%20aesthetic.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "2026-12-01",
+      "tags": [
+        "Nvidia",
+        "Governança Corporativa"
+      ]
+    },
     {
       "id": "radar-2026-11-30-aHR0cHM6Ly",
       "title": "IA da OpenAI desvenda mistério histórico secular",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Venture Capital"
-      ]
-    },
-    {
-      "id": "radar-2026-11-13-aHR0cHM6Ly",
-      "title": "ElevenLabs revoluciona reuniões com novo app de transcrição e notas inteligentes",
-      "summary": "A ElevenLabs lançou uma ferramenta inovadora focada em elevar a produtividade de equipes corporativas através de ditado e anotações automatizadas. A solução utiliza IA avançada para transformar reuniões em registros organizados e acessíveis em tempo real.",
-      "image": "/images/radar-ia/post-2026-11-13.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
-      "publishedAt": "2026-11-13",
-      "tags": [
-        "Inteligência Artificial",
-        "Produtividade"
       ]
     }
   ]
