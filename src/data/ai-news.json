@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-02T05:07:38.796Z",
+  "updatedAt": "2026-12-03T09:36:23.702Z",
   "posts": [
+    {
+      "id": "radar-2026-12-03-aHR0cHM6Ly",
+      "title": "OpenAI mantém integração com Cursor após novo acordo com SpaceX",
+      "summary": "Apesar do histórico conturbado entre as lideranças, a OpenAI reverteu sua decisão e manteve o suporte à ferramenta de IA Cursor. O movimento foi viabilizado por um novo acordo estratégico envolvendo a SpaceX.",
+      "image": "https://image.pollinations.ai/prompt/Modern%20abstract%20representation%20of%20neural%20networks%20connecting%20with%20rocket%20silhouette%2C%20minimalist%20tech%20aesthetic%2C%20vibrant%20blue%20and%20purple%20neon%20lights.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "publishedAt": "2026-12-03",
+      "tags": [
+        "Inteligência Artificial",
+        "Desenvolvimento de Software"
+      ]
+    },
     {
       "id": "radar-2026-12-01-aHR0cHM6Ly",
       "title": "Os bastidores da crise na Nvidia: o caso Jensen Huang",
@@ -220,19 +233,6 @@
       "tags": [
         "Nvidia",
         "Cibersegurança"
-      ]
-    },
-    {
-      "id": "radar-2026-11-13-aHR0cHM6Ly",
-      "title": "Saída de Jensen Huang da Nvidia ameaça financiamento de startups de IA",
-      "summary": "A aposentadoria ou saída de Jensen Huang do comando da Nvidia acendeu o alerta vermelho entre investidores de risco e fundadores de inteligência artificial. Sob sua liderança, a gigante dos chips injetou dezenas de bilhões de dólares no ecossistema global de tecnologia. Sem o executivo na linha de frente, o mercado já se prepara para cheques menores e avaliações mais conservadoras de novas empresas.",
-      "image": "/images/radar-ia/post-2026-11-13.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-      "publishedAt": "2026-11-13",
-      "tags": [
-        "Inteligência Artificial",
-        "Venture Capital"
       ]
     }
   ]
