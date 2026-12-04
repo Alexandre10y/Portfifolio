@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-03T09:36:23.702Z",
+  "updatedAt": "2026-12-04T16:30:33.473Z",
   "posts": [
+    {
+      "id": "radar-2026-12-04-aHR0cHM6Ly",
+      "title": "O Custo de Processamento É o Maior Freio para o Avanço da IA",
+      "summary": "Um dos maiores obstáculos para a expansão descontrolada de agentes de inteligência artificial é a própria barreira financeira e de infraestrutura. Para operar de forma contínua, esses sistemas exigem um alto poder de computação que é difícil e caro de obter. Essa limitação prática acaba impondo um freio natural ao crescimento desenfreado da tecnologia.",
+      "image": "https://image.pollinations.ai/prompt/Futuristic%20server%20room%20with%20glowing%20energy%20blocks%20and%20digital%20data%20streams%20representing%20compute%20power%2C%20sleek%203D%20tech%20illustration%2C%20cinematic%20lighting.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "publishedAt": "2026-12-04",
+      "tags": [
+        "Inteligência Artificial",
+        "Infraestrutura de TI"
+      ]
+    },
     {
       "id": "radar-2026-12-03-aHR0cHM6Ly",
       "title": "OpenAI mantém integração com Cursor após novo acordo com SpaceX",
@@ -220,19 +233,6 @@
       "tags": [
         "Cibersegurança",
         "Inteligência Artificial"
-      ]
-    },
-    {
-      "id": "radar-2026-11-15-aHR0cHM6Ly",
-      "title": "Crise de Segurança na Nvidia: Renúncia de Jensen Huang Expõe Vulnerabilidades Corporativas",
-      "summary": "A recente saída do chefe de segurança da Nvidia e a renúncia do CEO Jensen Huang trouxeram à tona sérias preocupações sobre vazamentos estratégicos na gigante dos chips. O escândalo envolve suspeitas de desvio de semicondutores para a China por meio de relacionamentos corporativos não monitorados. Especialistas alertam que a maioria das equipes de segurança interna não está preparada para conter esse tipo de vazamento informal.",
-      "image": "/images/radar-ia/post-2026-11-15.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-      "publishedAt": "2026-11-15",
-      "tags": [
-        "Nvidia",
-        "Cibersegurança"
       ]
     }
   ]
