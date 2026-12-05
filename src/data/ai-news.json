@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-04T16:30:33.473Z",
+  "updatedAt": "2026-12-05T16:40:22.584Z",
   "posts": [
+    {
+      "id": "radar-2026-12-05-aHR0cHM6Ly",
+      "title": "Nvidia Aponta Falhas na Alta Gestão para Justificar Atraso em Relatório à SEC",
+      "summary": "Em um novo documento enviado à SEC, a Nvidia justificou o atraso na entrega de seu relatório trimestral citando problemas na conduta da própria alta liderança. A declaração surge em meio a investigações em andamento envolvendo o CEO Jensen Huang. O episódio levanta questionamentos sobre a governança corporativa da gigante dos chips em um momento crucial para o mercado de IA.",
+      "image": "/images/radar-ia/post-2026-12-05.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publishedAt": "2026-12-05",
+      "tags": [
+        "Nvidia",
+        "Governança Corporativa"
+      ]
+    },
     {
       "id": "radar-2026-12-04-aHR0cHM6Ly",
       "title": "O Custo de Processamento É o Maior Freio para o Avanço da IA",
@@ -220,19 +233,6 @@
       "tags": [
         "Nvidia",
         "Tecnologia"
-      ]
-    },
-    {
-      "id": "radar-2026-11-16-aHR0cHM6Ly",
-      "title": "FBI alerta: ferramenta hacker de IA é usada para invadir redes em menos de 3 horas",
-      "summary": "O FBI alertou que a ferramenta de IA de código aberto Artex está sendo utilizada em ciberataques de alta velocidade, capazes de violar redes corporativas em menos de três horas. A solução já causou estragos significativos, impactando uma gigante de TI nos Estados Unidos e o setor financeiro da Coreia do Sul.",
-      "image": "/images/radar-ia/post-2026-11-16.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-      "publishedAt": "2026-11-16",
-      "tags": [
-        "Cibersegurança",
-        "Inteligência Artificial"
       ]
     }
   ]
