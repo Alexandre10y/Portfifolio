@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-05T16:40:22.584Z",
+  "updatedAt": "2026-12-06T16:40:46.121Z",
   "posts": [
+    {
+      "id": "radar-2026-12-06-aHR0cHM6Ly",
+      "title": "Ferramentas de detecção de IA não são infalíveis, alerta CEO da Pangram",
+      "summary": "O CEO da startup Pangram, Max Spero, alertou que é um erro considerar os detectores de conteúdo por inteligência artificial como ferramentas infalíveis. A declaração reforça os desafios técnicos da indústria em lidar com margens de erro e falsos positivos na identificação de textos automatizados. O posicionamento destaca a necessidade de combinar essas tecnologias com análise e supervisão humana.",
+      "image": "/images/radar-ia/post-2026-12-06.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "2026-12-06",
+      "tags": [
+        "Inteligência Artificial",
+        "Detecção de IA"
+      ]
+    },
     {
       "id": "radar-2026-12-05-aHR0cHM6Ly",
       "title": "Nvidia Aponta Falhas na Alta Gestão para Justificar Atraso em Relatório à SEC",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Nvidia"
-      ]
-    },
-    {
-      "id": "radar-2026-11-17-aHR0cHM6Ly",
-      "title": "Jensen Huang declara que seria uma honra retornar como CEO da Nvidia",
-      "summary": "Em sua primeira manifestação pública desde que renunciou, o fundador da Nvidia, Jensen Huang, sinalizou total disposição para voltar ao comando da gigante dos chips. O executivo afirmou que ficaria honrado caso receba a oportunidade de liderar a empresa novamente. A declaração movimenta o setor de inteligência artificial e levanta expectativas sobre os próximos passos da companhia.",
-      "image": "/images/radar-ia/post-2026-11-17.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
-      "publishedAt": "2026-11-17",
-      "tags": [
-        "Nvidia",
-        "Tecnologia"
       ]
     }
   ]
