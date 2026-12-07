@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-06T16:40:46.121Z",
+  "updatedAt": "2026-12-07T21:09:39.363Z",
   "posts": [
+    {
+      "id": "radar-2026-12-07-aHR0cHM6Ly",
+      "title": "Suno lança novo selo para redefinir a identificação de músicas geradas por IA",
+      "summary": "A startup Suno apresentou uma nova etiqueta de identificação para faixas que utilizam inteligência artificial no processo de criação. A iniciativa visa transformar a percepção da indústria sobre o papel da tecnologia na composição, sem desvalorizar o processo criativo. Com isso, a empresa busca estabelecer um novo padrão de transparência e autoria para o futuro da música.",
+      "image": "/images/radar-ia/post-2026-12-07.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "publishedAt": "2026-12-07",
+      "tags": [
+        "IA Generativa",
+        "Música Tech"
+      ]
+    },
     {
       "id": "radar-2026-12-06-aHR0cHM6Ly",
       "title": "Ferramentas de detecção de IA não são infalíveis, alerta CEO da Pangram",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Anthropic"
-      ]
-    },
-    {
-      "id": "radar-2026-11-18-aHR0cHM6Ly",
-      "title": "O fim de uma era: Sam Altman destaca impacto de Jensen Huang no setor de IA",
-      "summary": "O CEO da OpenAI, Sam Altman, afirmou ser difícil imaginar a indústria de inteligência artificial sem Jensen Huang, que renunciou recentemente ao comando da Nvidia. A saída repentina do executivo ocorreu em meio a escândalos de grande repercussão, incluindo acusações de espionagem. O acontecimento marca uma reviravolta histórica na liderança do mercado global de tecnologia e chips.",
-      "image": "/images/radar-ia/post-2026-11-18.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-      "publishedAt": "2026-11-18",
-      "tags": [
-        "Inteligência Artificial",
-        "Nvidia"
       ]
     }
   ]
