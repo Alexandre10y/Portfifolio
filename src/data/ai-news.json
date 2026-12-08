@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-07T21:09:39.363Z",
+  "updatedAt": "2026-12-08T19:53:04.662Z",
   "posts": [
+    {
+      "id": "radar-2026-12-08-aHR0cHM6Ly",
+      "title": "Anthropic impõe limites no Claude para proteger sistemas de criptografia",
+      "summary": "A Anthropic implementou novas barreiras de segurança para impedir que o modelo Claude seja utilizado na busca por vulnerabilidades em algoritmos de criptografia. A medida visa evitar que a inteligência artificial auxilie na quebra de padrões essenciais para a proteção de dados globais. Com a atualização, a empresa reforça seu compromisso com o desenvolvimento responsável da tecnologia e a mitigação de riscos cibernéticos.",
+      "image": "/images/radar-ia/post-2026-12-08.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "2026-12-08",
+      "tags": [
+        "Inteligência Artificial",
+        "Cibersegurança"
+      ]
+    },
     {
       "id": "radar-2026-12-07-aHR0cHM6Ly",
       "title": "Suno lança novo selo para redefinir a identificação de músicas geradas por IA",
@@ -220,19 +233,6 @@
       "tags": [
         "Nvidia",
         "Mercado de IA"
-      ]
-    },
-    {
-      "id": "radar-2026-11-19-aHR0cHM6Ly",
-      "title": "CEO da Anthropic Reafirma Compromisso com Desenvolvimento Responsável de IA na Nasdaq",
-      "summary": "Durante a abertura do mercado na Nasdaq, o CEO da Anthropic, Dario Amodei, reforçou a determinação da empresa em manter um ritmo controlado no avanço da inteligência artificial. Ele enfatizou que o compromisso com o desenvolvimento seguro da tecnologia prevalecerá, independentemente de pressões comerciais ou políticas. A declaração consolida a postura ética da startup no cenário competitivo de IA.",
-      "image": "/images/radar-ia/post-2026-11-19.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-      "publishedAt": "2026-11-19",
-      "tags": [
-        "Inteligência Artificial",
-        "Anthropic"
       ]
     }
   ]
