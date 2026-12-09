@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-08T19:53:04.662Z",
+  "updatedAt": "2026-12-09T22:52:49.102Z",
   "posts": [
+    {
+      "id": "radar-2026-12-09-aHR0cHM6Ly",
+      "title": "Ex-chefe de produto do X lança Foil, startup focada na segurança de agentes de IA",
+      "summary": "O ex-chefe de produto do X anunciou o lançamento da Foil, uma startup dedicada a construir infraestrutura de confiança para a era digital. A solução busca ajudar empresas a diferenciar agentes de IA legítimos de bots maliciosos, garantindo maior segurança à medida que a automação se expande no cotidiano.",
+      "image": "/images/radar-ia/post-2026-12-09.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "publishedAt": "2026-12-09",
+      "tags": [
+        "Inteligência Artificial",
+        "Cibersegurança"
+      ]
+    },
     {
       "id": "radar-2026-12-08-aHR0cHM6Ly",
       "title": "Anthropic impõe limites no Claude para proteger sistemas de criptografia",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Energia Limpa"
-      ]
-    },
-    {
-      "id": "radar-2026-11-20-aHR0cHM6Ly",
-      "title": "Nvidia em Transição: Lucros Sólidos e Mudanças Estratégicas",
-      "summary": "Mesmo em meio à turbulência pela saída do CEO Jensen Huang, a Nvidia apresentou resultados financeiros robustos e perspectivas de crescimento contínuo. A gigante de chips anunciou a suspensão das vendas do modelo H200 na China, reafirmando sua autonomia estratégica perante pressões externas.",
-      "image": "/images/radar-ia/post-2026-11-20.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-      "publishedAt": "2026-11-20",
-      "tags": [
-        "Nvidia",
-        "Mercado de IA"
       ]
     }
   ]
