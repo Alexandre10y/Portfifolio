@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-09T22:52:49.102Z",
+  "updatedAt": "2026-12-11T00:49:39.234Z",
   "posts": [
+    {
+      "id": "radar-2026-12-10-aHR0cHM6Ly",
+      "title": "Nvidia no Congresso: Jensen Huang detalha plano para conter o desvio de chips",
+      "summary": "O CEO da Nvidia, Jensen Huang, prestou depoimento no Congresso norte-americano pela terceira vez no mês para apresentar estratégias contra o desvio ilegal de seus microchips de IA. A iniciativa busca combater o mercado paralelo e garantir conformidade com as rígidas restrições de exportação dos Estados Unidos. O movimento destaca a crescente pressão geopolítica sobre a cadeia de suprimentos da tecnologia de ponta.",
+      "image": "/images/radar-ia/post-2026-12-10.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "publishedAt": "2026-12-10",
+      "tags": [
+        "Nvidia",
+        "Semicondutores"
+      ]
+    },
     {
       "id": "radar-2026-12-09-aHR0cHM6Ly",
       "title": "Ex-chefe de produto do X lança Foil, startup focada na segurança de agentes de IA",
@@ -220,19 +233,6 @@
       "tags": [
         "Privacidade",
         "Inteligência Artificial"
-      ]
-    },
-    {
-      "id": "radar-2026-11-20-aHR0cHM6Ly",
-      "title": "Daniel Ek apoia startup de fusão nuclear criada por pesquisador de IA",
-      "summary": "O fundador do Spotify, Daniel Ek, anunciou investimento na Europa Fusion, uma nova startup focada no desenvolvimento de energia por fusão nuclear. A empresa, idealizada por um especialista em inteligência artificial, busca unir IA e física para acelerar a criação de uma fonte de energia limpa e inagotável. O movimento destaca a crescente aplicação de modelos avançados de IA na solução de grandes desafios da transição energética global.",
-      "image": "/images/radar-ia/post-2026-11-20.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "publishedAt": "2026-11-20",
-      "tags": [
-        "Inteligência Artificial",
-        "Energia Limpa"
       ]
     }
   ]
