@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T00:56:26.538Z",
+  "updatedAt": "2026-12-12T23:28:46.653Z",
   "posts": [
+    {
+      "id": "radar-2026-12-12-aHR0cHM6Ly",
+      "title": "Google suspende colaboração com a startup de rotulagem de dados Mercor",
+      "summary": "O Google supostamente interrompeu suas operações com a startup de rotulagem de dados Mercor. A decisão aparenta não ter relação com as acusações recentes sobre os negócios da startup na China, mas sinaliza ajustes nas parcerias estratégicas da gigante da tecnologia. O movimento reflete as constantes reestruturações na cadeia de suprimentos de dados para inteligência artificial.",
+      "image": "/images/radar-ia/post-2026-12-12.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "Inteligência Artificial",
+        "Google"
+      ]
+    },
     {
       "id": "radar-2026-12-12-aHR0cHM6Ly",
       "title": "Cofundador da Zoox apresenta robô de entregas mutante focado em frete grátis",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Mercado Financeiro"
-      ]
-    },
-    {
-      "id": "radar-2026-11-23-aHR0cHM6Ly",
-      "title": "Google conecta Busca por IA ao Drive e Carteira para respostas personalizadas",
-      "summary": "O Google expandiu o Modo IA de sua ferramenta de busca ao integrá-lo diretamente ao Google Drive, à Carteira e ao aplicativo Gemini. A novidade aproveita os dados do próprio ecossistema do usuário para entregar respostas altamente contextuais e sob medida em tempo real.",
-      "image": "/images/radar-ia/post-2026-11-23.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "publishedAt": "2026-11-23",
-      "tags": [
-        "Inteligência Artificial",
-        "Google"
       ]
     }
   ]
