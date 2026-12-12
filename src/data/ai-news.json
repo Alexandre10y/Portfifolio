@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-11T00:49:39.234Z",
+  "updatedAt": "2026-12-12T00:56:26.538Z",
   "posts": [
+    {
+      "id": "radar-2026-12-12-aHR0cHM6Ly",
+      "title": "Cofundador da Zoox apresenta robô de entregas mutante focado em frete grátis",
+      "summary": "O cofundador da Zoox, Tim Kentley-Klay, revelou o novo projeto de sua startup Hyprlabs: um robô de entregas inovador capaz de mudar de forma para se adaptar a diferentes cargas e terrenos. Além da tecnologia adaptativa, a empresa busca revolucionar a logística urbana com um modelo de negócios que elimina totalmente as taxas de frete para os consumidores.",
+      "image": "/images/radar-ia/post-2026-12-12.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "publishedAt": "2026-12-12",
+      "tags": [
+        "Robótica",
+        "Automação"
+      ]
+    },
     {
       "id": "radar-2026-12-10-aHR0cHM6Ly",
       "title": "Nvidia no Congresso: Jensen Huang detalha plano para conter o desvio de chips",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Google"
-      ]
-    },
-    {
-      "id": "radar-2026-11-21-aHR0cHM6Ly",
-      "title": "Signal fortalece privacidade e bloqueia capturas de tela contra ameaças de IA",
-      "summary": "O Signal implementou restrições severas em capturas de tela nos aplicativos Android e iOS para reforçar a segurança de dados. A medida visa combater ameaças emergentes de vigilância por inteligência artificial, garantindo maior proteção à privacidade dos usuários.",
-      "image": "https://image.pollinations.ai/prompt/A%20secure%20digital%20padlock%20icon%20integrated%20into%20a%20futuristic%20glowing%20neural%20network%20shield%2C%20dark%20aesthetic%20with%20blue%20neon%20lines.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "publishedAt": "2026-11-21",
-      "tags": [
-        "Privacidade",
-        "Inteligência Artificial"
       ]
     }
   ]
