@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T23:28:46.653Z",
+  "updatedAt": "2026-12-13T23:18:03.908Z",
   "posts": [
+    {
+      "id": "radar-2026-12-13-aHR0cHM6Ly",
+      "title": "Apple prepara óculos inteligentes e novos iPhones para marcar 20 anos do dispositivo",
+      "summary": "Para comemorar as duas décadas do iPhone em 2027, a Apple planeja lançar uma grande variedade de novos produtos no mercado. Entre os destaques esperados estão os seus primeiros óculos inteligentes e uma linha renovada de smartphones. A estratégia promete expandir o ecossistema da empresa com dispositivos focados no futuro da tecnologia pessoal.",
+      "image": "/images/radar-ia/post-2026-12-13.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "publishedAt": "2026-12-13",
+      "tags": [
+        "Apple",
+        "Inovação"
+      ]
+    },
     {
       "id": "radar-2026-12-12-aHR0cHM6Ly",
       "title": "Google suspende colaboração com a startup de rotulagem de dados Mercor",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Regulamentação"
-      ]
-    },
-    {
-      "id": "radar-2026-11-24-aHR0cHM6Ly",
-      "title": "Ações da Anthropic caem abaixo do IPO e acendem alerta para startups de IA",
-      "summary": "As ações da Anthropic registraram uma queda abaixo do valor inicial do IPO, sinalizando um momento de cautela para o setor de inteligência artificial. Esse desaquecimento pós-abertura de capital deve pressionar a avaliação de mercado de outras startups de tecnologia. A retração reflete o ajuste de expectativas dos investidores sobre o retorno financeiro real dos pesados aportes na área.",
-      "image": "/images/radar-ia/post-2026-11-24.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "publishedAt": "2026-11-24",
-      "tags": [
-        "Inteligência Artificial",
-        "Mercado Financeiro"
       ]
     }
   ]
