@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-13T23:18:03.908Z",
+  "updatedAt": "2026-12-15T04:12:12.497Z",
   "posts": [
+    {
+      "id": "radar-2026-12-15-aHR0cHM6Ly",
+      "title": "Oracle desafia céticos da IA e garante financiamento até 2030",
+      "summary": "A Oracle ignorou o ceticismo do mercado e afirmou que seus planos de expansão em infraestrutura de inteligência artificial estão totalmente financiados até 2030. No entanto, os dados financeiros da empresa ainda mostram o desafio de equilibrar os altos investimentos de capital com a receita efetiva. A estratégia reforça uma aposta agressiva de longo prazo da gigante da tecnologia na corrida da IA.",
+      "image": "/images/radar-ia/post-2026-12-15.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "publishedAt": "2026-12-15",
+      "tags": [
+        "Oracle",
+        "Inteligência Artificial"
+      ]
+    },
     {
       "id": "radar-2026-12-13-aHR0cHM6Ly",
       "title": "Apple prepara óculos inteligentes e novos iPhones para marcar 20 anos do dispositivo",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Tecnologia"
-      ]
-    },
-    {
-      "id": "radar-2026-11-25-aHR0cHM6Ly",
-      "title": "Nova York bane brinquedos com IA por 5 anos devido a riscos à segurança infantil",
-      "summary": "O estado de Nova York proibiu a comercialização de brinquedos equipados com chatbots de Inteligência Artificial pelo período de cinco anos. A decisão foi impulsionada por pesquisas da Common Sense Media que apontaram falhas graves de segurança, incluindo a exposição de crianças a conteúdos inadequados e riscos ao seu desenvolvimento emocional.",
-      "image": "/images/radar-ia/post-2026-11-25.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "publishedAt": "2026-11-25",
-      "tags": [
-        "Inteligência Artificial",
-        "Regulamentação"
       ]
     }
   ]
