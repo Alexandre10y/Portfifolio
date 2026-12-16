@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-16T03:19:00.817Z",
+  "updatedAt": "2026-12-16T18:30:39.404Z",
   "posts": [
+    {
+      "id": "radar-2026-12-16-aHR0cHM6Ly",
+      "title": "Criadora do agente Devin adquire Zellic e fortalece cibersegurança",
+      "summary": "A Cognition, criadora do renomado agente de codificação por inteligência artificial Devin, anunciou a aquisição da startup de segurança Zellic. Este é o segundo investimento estratégico da empresa no setor de cibersegurança em apenas dois meses. A iniciativa busca integrar soluções avançadas de proteção digital diretamente ao ecossistema de desenvolvimento automatizado de software.",
+      "image": "/images/radar-ia/post-2026-12-16.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "publishedAt": "2026-12-16",
+      "tags": [
+        "Inteligência Artificial",
+        "Cibersegurança"
+      ]
+    },
     {
       "id": "radar-2026-12-15-aHR0cHM6Ly",
       "title": "Allstate confirma que apagão massivo nos sistemas foi causado por ciberataques com IA",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Japão"
-      ]
-    },
-    {
-      "id": "radar-2026-11-26-aHR0cHM6Ly",
-      "title": "Nvidia suspende envio de chips de IA para o Sudeste Asiático",
-      "summary": "A Nvidia orientou seus parceiros de fabricação a pausar as entregas de servidores com tecnologia de IA para a Malásia, Cingapura, Tailândia e Indonésia. A decisão atende ao endurecimento das restrições dos Estados Unidos para evitar o desvio dessas tecnologias avançadas para a China. A medida reflete o impacto direto das tensões geopolíticas na cadeia global de suprimentos de hardware.",
-      "image": "/images/radar-ia/post-2026-11-26.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "publishedAt": "2026-11-26",
-      "tags": [
-        "Nvidia",
-        "Geopolítica"
       ]
     }
   ]
