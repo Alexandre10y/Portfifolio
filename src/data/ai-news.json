@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-15T04:12:12.497Z",
+  "updatedAt": "2026-12-16T03:19:00.817Z",
   "posts": [
+    {
+      "id": "radar-2026-12-15-aHR0cHM6Ly",
+      "title": "Allstate confirma que apagão massivo nos sistemas foi causado por ciberataques com IA",
+      "summary": "A gigante dos seguros Allstate revelou que a recente e massiva interrupção em seus sistemas foi provocada por ciberataques impulsionados por inteligência artificial. A empresa informou que ainda investiga a extensão total do incidente, mas destacou que não espera um impacto financeiro relevante.",
+      "image": "/images/radar-ia/post-2026-12-15.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-15",
+      "tags": [
+        "Cibersegurança",
+        "Inteligência Artificial"
+      ]
+    },
     {
       "id": "radar-2026-12-15-aHR0cHM6Ly",
       "title": "Oracle desafia céticos da IA e garante financiamento até 2030",
@@ -220,19 +233,6 @@
       "tags": [
         "Nvidia",
         "Geopolítica"
-      ]
-    },
-    {
-      "id": "radar-2026-11-26-aHR0cHM6Ly",
-      "title": "Eficiência vs. Criatividade: O Dilema da Era da IA",
-      "summary": "Enquanto a Anthropic avança rumo ao IPO, o sucesso estrondoso de Grand Theft Auto VI reafirma o valor insubstituível do esforço humano na indústria criativa. O contraste destaca que, no entretenimento, a busca pela eficiência algorítmica não supera a qualidade artesanal.",
-      "image": "/images/radar-ia/post-2026-11-26.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "publishedAt": "2026-11-26",
-      "tags": [
-        "Inteligência Artificial",
-        "Tecnologia"
       ]
     }
   ]
