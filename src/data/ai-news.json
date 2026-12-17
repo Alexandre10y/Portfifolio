@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-16T18:30:39.404Z",
+  "updatedAt": "2026-12-17T14:43:56.832Z",
   "posts": [
+    {
+      "id": "radar-2026-12-17-aHR0cHM6Ly",
+      "title": "Escândalo Nvidia: Secretário Lutnick pressionado sobre atraso em sanções",
+      "summary": "O Secretário de Comércio, Howard Lutnick, enfrenta o Senado para explicar a demora na inclusão da Megaspeed em listas negras de tecnologia. A pressão aumenta sobre a gestão governamental após quatro agências recomendarem ações imediatas contra a empresa.",
+      "image": "/images/radar-ia/post-2026-12-17.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "publishedAt": "2026-12-17",
+      "tags": [
+        "Inteligência Artificial",
+        "Geopolítica Tecnológica"
+      ]
+    },
     {
       "id": "radar-2026-12-16-aHR0cHM6Ly",
       "title": "Criadora do agente Devin adquire Zellic e fortalece cibersegurança",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Startups"
-      ]
-    },
-    {
-      "id": "radar-2026-11-28-aHR0cHM6Ly",
-      "title": "Além da Segurança Nacional: Sakana AI Quer Impulsionar a Indústria Japonesa com IA Nativa",
-      "summary": "A startup Sakana AI está desenvolvendo modelos próprios de inteligência artificial para fortalecer a competitividade industrial do Japão no cenário global. Segundo o CEO da empresa, a iniciativa vai além das questões de segurança nacional e busca posicionar o país na vanguarda tecnológica. Essa estratégia visa construir uma infraestrutura de IA autônoma e altamente adaptada às necessidades do mercado japonês.",
-      "image": "/images/radar-ia/post-2026-11-28.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "publishedAt": "2026-11-28",
-      "tags": [
-        "Inteligência Artificial",
-        "Japão"
       ]
     }
   ]
