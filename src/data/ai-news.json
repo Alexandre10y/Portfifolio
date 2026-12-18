@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-17T14:43:56.832Z",
+  "updatedAt": "2026-12-18T14:30:47.410Z",
   "posts": [
+    {
+      "id": "radar-2026-12-18-aHR0cHM6Ly",
+      "title": "Thinking Machines Lança Seu Aguardado Modelo de IA em Tempo Real",
+      "summary": "Após um ano desafiador, a startup Thinking Machines alcançou uma conquista importante ao disponibilizar seu novo modelo de IA em tempo real. Atualmente em versão de visualização limitada, a ferramenta cumpre a promessa da empresa de entregar processamento instantâneo. A novidade representa um avanço significativo para a equipe de Mira Murati no competitivo mercado de inteligência artificial.",
+      "image": "https://image.pollinations.ai/prompt/A%20sleek%2C%20futuristic%20artificial%20intelligence%20core%20glowing%20with%20real-time%20dynamic%20data%20streams%2C%20abstract%20digital%20art%20style%2C%20no%20text%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publishedAt": "2026-12-18",
+      "tags": [
+        "Inteligência Artificial",
+        "Tecnologia"
+      ]
+    },
     {
       "id": "radar-2026-12-17-aHR0cHM6Ly",
       "title": "Escândalo Nvidia: Secretário Lutnick pressionado sobre atraso em sanções",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Inovação"
-      ]
-    },
-    {
-      "id": "radar-2026-11-29-aHR0cHM6Ly",
-      "title": "Startup indiana de IA Rocket encerra operações após perda de investimento",
-      "summary": "A startup indiana Rocket, desenvolvida como concorrente de ferramentas de código como Replit e Lovable, anunciou o encerramento definitivo de suas atividades. A decisão ocorreu após investidores cancelarem uma rodada de aportes financeiros previamente planejada, deixando a empresa sem caixa suficiente. O encerramento surpreende o mercado tech, visto que a startup contava com o apoio de gigantes como Accel e Salesforce Ventures.",
-      "image": "/images/radar-ia/post-2026-11-29.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "publishedAt": "2026-11-29",
-      "tags": [
-        "Inteligência Artificial",
-        "Startups"
       ]
     }
   ]
