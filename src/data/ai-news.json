@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-19T13:47:02.017Z",
+  "updatedAt": "2026-12-20T13:53:57.697Z",
   "posts": [
+    {
+      "id": "radar-2026-12-19-aHR0cHM6Ly",
+      "title": "Desafios na Aviação: Implementação de IA gera atrito no controle de tráfego aéreo",
+      "summary": "A integração acelerada do sistema de IA SMART pela FAA enfrenta resistência de controladores de tráfego aéreo, que relatam frustração e desorientação operacional. O caso destaca os riscos críticos de implementar tecnologias de automação sem o devido treinamento e adaptação das equipes humanas.",
+      "image": "/images/radar-ia/post-2026-12-19.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publishedAt": "2026-12-19",
+      "tags": [
+        "Inteligência Artificial",
+        "Aviação"
+      ]
+    },
     {
       "id": "radar-2026-12-18-aHR0cHM6Ly",
       "title": "Cibersegurança e IA: Por que o apocalipse digital é um mito",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Desenvolvimento de Software"
-      ]
-    },
-    {
-      "id": "radar-2026-12-01-aHR0cHM6Ly",
-      "title": "Os bastidores da crise na Nvidia: o caso Jensen Huang",
-      "summary": "Uma linha do tempo detalhada revela os desdobramentos da polêmica renúncia e subsequente recondução de Jensen Huang ao cargo de CEO da Nvidia. O caso destaca momentos críticos de governança corporativa que impactaram a trajetória da gigante dos semicondutores.",
-      "image": "https://image.pollinations.ai/prompt/Modern%20corporate%20glass%20office%20building%20with%20abstract%20digital%20neural%20network%20glowing%20in%20the%20background%2C%20cinematic%20lighting%2C%20high%20tech%20aesthetic.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "publishedAt": "2026-12-01",
-      "tags": [
-        "Nvidia",
-        "Governança Corporativa"
       ]
     }
   ]
