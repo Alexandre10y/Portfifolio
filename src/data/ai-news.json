@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T13:53:57.697Z",
+  "updatedAt": "2026-12-21T17:22:24.679Z",
   "posts": [
+    {
+      "id": "radar-2026-12-21-aHR0cHM6Ly",
+      "title": "Earendil lança Pi Roam: o novo sistema operacional agentic de código aberto",
+      "summary": "A startup Earendil captou US$ 25 milhões em rodada seed e apresentou o Pi Roam, um sistema operacional focado em agentes autônomos. A iniciativa promete revolucionar a infraestrutura de desenvolvimento com uma plataforma open-source inovadora e escalável.",
+      "image": "/images/radar-ia/post-2026-12-21.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publishedAt": "2026-12-21",
+      "tags": [
+        "Inteligência Artificial",
+        "Open Source"
+      ]
+    },
     {
       "id": "radar-2026-12-19-aHR0cHM6Ly",
       "title": "Desafios na Aviação: Implementação de IA gera atrito no controle de tráfego aéreo",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Infraestrutura de TI"
-      ]
-    },
-    {
-      "id": "radar-2026-12-03-aHR0cHM6Ly",
-      "title": "OpenAI mantém integração com Cursor após novo acordo com SpaceX",
-      "summary": "Apesar do histórico conturbado entre as lideranças, a OpenAI reverteu sua decisão e manteve o suporte à ferramenta de IA Cursor. O movimento foi viabilizado por um novo acordo estratégico envolvendo a SpaceX.",
-      "image": "https://image.pollinations.ai/prompt/Modern%20abstract%20representation%20of%20neural%20networks%20connecting%20with%20rocket%20silhouette%2C%20minimalist%20tech%20aesthetic%2C%20vibrant%20blue%20and%20purple%20neon%20lights.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "publishedAt": "2026-12-03",
-      "tags": [
-        "Inteligência Artificial",
-        "Desenvolvimento de Software"
       ]
     }
   ]
