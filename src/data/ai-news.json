@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-22T15:23:03.117Z",
+  "updatedAt": "2026-12-23T15:20:24.350Z",
   "posts": [
+    {
+      "id": "radar-2026-12-22-aHR0cHM6Ly",
+      "title": "Friend Lança Assistente de IA Vestível com Funções de Compras por US$ 999 ao Mês",
+      "summary": "O pingente de IA da startup Friend agora é capaz de navegar na web e realizar compras autonomamente para os usuários. Essa expansão de recursos marca a transição da empresa para um modelo de assinatura premium de US$ 999 mensais. A novidade busca transformar o dispositivo vestível em um assistente pessoal executivo para o dia a dia.",
+      "image": "/images/radar-ia/post-2026-12-22.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22",
+      "tags": [
+        "Inteligência Artificial",
+        "Tecnologia Vestível"
+      ]
+    },
     {
       "id": "radar-2026-12-22-aHR0cHM6Ly",
       "title": "A Nova Guerra da Criptografia: Restrições em IAs Geram Polêmica",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Detecção de IA"
-      ]
-    },
-    {
-      "id": "radar-2026-12-05-aHR0cHM6Ly",
-      "title": "Nvidia Aponta Falhas na Alta Gestão para Justificar Atraso em Relatório à SEC",
-      "summary": "Em um novo documento enviado à SEC, a Nvidia justificou o atraso na entrega de seu relatório trimestral citando problemas na conduta da própria alta liderança. A declaração surge em meio a investigações em andamento envolvendo o CEO Jensen Huang. O episódio levanta questionamentos sobre a governança corporativa da gigante dos chips em um momento crucial para o mercado de IA.",
-      "image": "/images/radar-ia/post-2026-12-05.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "publishedAt": "2026-12-05",
-      "tags": [
-        "Nvidia",
-        "Governança Corporativa"
       ]
     }
   ]
