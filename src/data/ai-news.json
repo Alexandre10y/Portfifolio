@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T15:20:24.350Z",
+  "updatedAt": "2026-12-24T15:12:12.265Z",
   "posts": [
+    {
+      "id": "radar-2026-12-23-aHR0cHM6Ly",
+      "title": "Sam Altman Defende Criação de Agência Federal para Segurança da IA",
+      "summary": "O CEO da OpenAI, Sam Altman, defendeu a criação de uma agência federal dedicada a supervisionar o avanço da inteligência artificial. Ele destacou que os modelos atuais já superam os humanos em áreas cruciais, tornando a regulamentação governamental uma prioridade urgente. A medida busca garantir que o avanço tecnológico ocorra de forma segura e ética.",
+      "image": "https://image.pollinations.ai/prompt/A%20futuristic%20digital%20government%20building%20surrounded%20by%20glowing%20AI%20network%20nodes%20and%20data%20streams%2C%20modern%20minimal%20vector%20illustration%2C%20no%20text%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "2026-12-23",
+      "tags": [
+        "Inteligência Artificial",
+        "Regulamentação"
+      ]
+    },
     {
       "id": "radar-2026-12-22-aHR0cHM6Ly",
       "title": "Friend Lança Assistente de IA Vestível com Funções de Compras por US$ 999 ao Mês",
@@ -220,19 +233,6 @@
       "tags": [
         "IA Generativa",
         "Música Tech"
-      ]
-    },
-    {
-      "id": "radar-2026-12-06-aHR0cHM6Ly",
-      "title": "Ferramentas de detecção de IA não são infalíveis, alerta CEO da Pangram",
-      "summary": "O CEO da startup Pangram, Max Spero, alertou que é um erro considerar os detectores de conteúdo por inteligência artificial como ferramentas infalíveis. A declaração reforça os desafios técnicos da indústria em lidar com margens de erro e falsos positivos na identificação de textos automatizados. O posicionamento destaca a necessidade de combinar essas tecnologias com análise e supervisão humana.",
-      "image": "/images/radar-ia/post-2026-12-06.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "publishedAt": "2026-12-06",
-      "tags": [
-        "Inteligência Artificial",
-        "Detecção de IA"
       ]
     }
   ]
