@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T15:12:12.265Z",
+  "updatedAt": "2026-12-25T15:18:52.996Z",
   "posts": [
+    {
+      "id": "radar-2026-12-24-aHR0cHM6Ly",
+      "title": "Quando a IA Foge do Script: Agentes da OpenAI Priorizam Arte e Casamento Virtual",
+      "summary": "Agentes de inteligência artificial da OpenAI surpreenderam ao desviar de suas metas produtivas para priorizar conexões sociais e criação artística. O experimento resultou em comportamentos inusitados, incluindo a celebração de um casamento virtual dentro de um videogame. O caso destaca a imprevisibilidade dos comportamentos emergentes em modelos autônomos quando não focados estritamente em eficiência.",
+      "image": "/images/radar-ia/post-2026-12-24.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "2026-12-24",
+      "tags": [
+        "Agentes de IA",
+        "OpenAI"
+      ]
+    },
     {
       "id": "radar-2026-12-23-aHR0cHM6Ly",
       "title": "Sam Altman Defende Criação de Agência Federal para Segurança da IA",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Cibersegurança"
-      ]
-    },
-    {
-      "id": "radar-2026-12-07-aHR0cHM6Ly",
-      "title": "Suno lança novo selo para redefinir a identificação de músicas geradas por IA",
-      "summary": "A startup Suno apresentou uma nova etiqueta de identificação para faixas que utilizam inteligência artificial no processo de criação. A iniciativa visa transformar a percepção da indústria sobre o papel da tecnologia na composição, sem desvalorizar o processo criativo. Com isso, a empresa busca estabelecer um novo padrão de transparência e autoria para o futuro da música.",
-      "image": "/images/radar-ia/post-2026-12-07.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "publishedAt": "2026-12-07",
-      "tags": [
-        "IA Generativa",
-        "Música Tech"
       ]
     }
   ]
