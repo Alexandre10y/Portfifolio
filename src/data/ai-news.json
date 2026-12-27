@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-26T14:32:25.532Z",
+  "updatedAt": "2026-12-27T14:56:23.688Z",
   "posts": [
+    {
+      "id": "radar-2026-12-26-aHR0cHM6Ly",
+      "title": "IA e Engenharia Social Impulsionam Hackers Norte-Coreanos em Ataques Cripto",
+      "summary": "Hackers norte-coreanos estão utilizando inteligência artificial e engenharia social para intensificar ataques cibernéticos contra o setor de criptomoedas. Relatórios revelam que os criminosos comprometeram computadores de funcionários da Binance antes de grandes invasões à plataforma. Essa combinação de técnicas eleva o nível de ameaça global à segurança de ativos digitais.",
+      "image": "/images/radar-ia/post-2026-12-26.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26",
+      "tags": [
+        "Cibersegurança",
+        "Inteligência Artificial"
+      ]
+    },
     {
       "id": "radar-2026-12-25-aHR0cHM6Ly",
       "title": "\"Pace-quitting\": Pesquisadores abandonam IA por ritmo acelerado e riscos de segurança",
@@ -220,19 +233,6 @@
       "tags": [
         "Nvidia",
         "Semicondutores"
-      ]
-    },
-    {
-      "id": "radar-2026-12-09-aHR0cHM6Ly",
-      "title": "Ex-chefe de produto do X lança Foil, startup focada na segurança de agentes de IA",
-      "summary": "O ex-chefe de produto do X anunciou o lançamento da Foil, uma startup dedicada a construir infraestrutura de confiança para a era digital. A solução busca ajudar empresas a diferenciar agentes de IA legítimos de bots maliciosos, garantindo maior segurança à medida que a automação se expande no cotidiano.",
-      "image": "/images/radar-ia/post-2026-12-09.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "publishedAt": "2026-12-09",
-      "tags": [
-        "Inteligência Artificial",
-        "Cibersegurança"
       ]
     }
   ]
