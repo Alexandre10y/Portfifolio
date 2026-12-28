@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T14:56:23.688Z",
+  "updatedAt": "2026-12-28T18:17:25.493Z",
   "posts": [
+    {
+      "id": "radar-2026-12-27-aHR0cHM6Ly",
+      "title": "Trump alerta que controle de exportação de chips pode desencadear conflito em Taiwan",
+      "summary": "Donald Trump alertou congressistas republicanos que um novo projeto de lei para restringir a exportação de semicondutores pode tornar um ataque a Taiwan inevitável. Segundo a mensagem divulgada, o endurecimento das restrições tecnológicas tem o potencial de escalar as tensões geopolíticas para um conflito global. O posicionamento intensifica o debate sobre a segurança e o controle da cadeia internacional de suprimentos de microchips.",
+      "image": "/images/radar-ia/post-2026-12-27.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publishedAt": "2026-12-27",
+      "tags": [
+        "Semicondutores",
+        "Geopolítica"
+      ]
+    },
     {
       "id": "radar-2026-12-26-aHR0cHM6Ly",
       "title": "IA e Engenharia Social Impulsionam Hackers Norte-Coreanos em Ataques Cripto",
@@ -220,19 +233,6 @@
       "tags": [
         "Robótica",
         "Automação"
-      ]
-    },
-    {
-      "id": "radar-2026-12-10-aHR0cHM6Ly",
-      "title": "Nvidia no Congresso: Jensen Huang detalha plano para conter o desvio de chips",
-      "summary": "O CEO da Nvidia, Jensen Huang, prestou depoimento no Congresso norte-americano pela terceira vez no mês para apresentar estratégias contra o desvio ilegal de seus microchips de IA. A iniciativa busca combater o mercado paralelo e garantir conformidade com as rígidas restrições de exportação dos Estados Unidos. O movimento destaca a crescente pressão geopolítica sobre a cadeia de suprimentos da tecnologia de ponta.",
-      "image": "/images/radar-ia/post-2026-12-10.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "publishedAt": "2026-12-10",
-      "tags": [
-        "Nvidia",
-        "Semicondutores"
       ]
     }
   ]
