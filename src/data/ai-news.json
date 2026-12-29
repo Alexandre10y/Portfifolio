@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-28T18:17:25.493Z",
+  "updatedAt": "2026-12-29T16:04:22.433Z",
   "posts": [
+    {
+      "id": "radar-2026-12-29-aHR0cHM6Ly",
+      "title": "O Futuro da IA: Desenvolvimento Mais Caro e Acesso Democrático em 2027",
+      "summary": "Especialistas preveem uma mudança no mercado de IA para 2027, onde o custo de infraestrutura subirá, mas o acesso à inteligência se tornará mais barato. Essa dinâmica forçará uma consolidação do setor e transformará as estratégias de investimento e competitividade das empresas.",
+      "image": "https://image.pollinations.ai/prompt/Futuristic%20server%20room%20with%20glowing%20neural%20network%20pathways%2C%20high%20tech%20aesthetic%2C%20minimal%20abstract%20design%2C%20cinematic%20lighting%2C%208k%20resolution.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publishedAt": "2026-12-29",
+      "tags": [
+        "Inteligência Artificial",
+        "Mercado de Tecnologia"
+      ]
+    },
     {
       "id": "radar-2026-12-27-aHR0cHM6Ly",
       "title": "Trump alerta que controle de exportação de chips pode desencadear conflito em Taiwan",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Google"
-      ]
-    },
-    {
-      "id": "radar-2026-12-12-aHR0cHM6Ly",
-      "title": "Cofundador da Zoox apresenta robô de entregas mutante focado em frete grátis",
-      "summary": "O cofundador da Zoox, Tim Kentley-Klay, revelou o novo projeto de sua startup Hyprlabs: um robô de entregas inovador capaz de mudar de forma para se adaptar a diferentes cargas e terrenos. Além da tecnologia adaptativa, a empresa busca revolucionar a logística urbana com um modelo de negócios que elimina totalmente as taxas de frete para os consumidores.",
-      "image": "/images/radar-ia/post-2026-12-12.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "publishedAt": "2026-12-12",
-      "tags": [
-        "Robótica",
-        "Automação"
       ]
     }
   ]
