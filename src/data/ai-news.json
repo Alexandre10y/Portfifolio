@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-29T16:04:22.433Z",
+  "updatedAt": "2026-12-30T15:46:43.336Z",
   "posts": [
+    {
+      "id": "radar-2026-12-30-aHR0cHM6Ly",
+      "title": "Como desativar as sugestões do Gemini no Google Docs",
+      "summary": "O Google Docs introduziu pop-ups de escrita assistida por IA que podem interromper o fluxo de trabalho de alguns usuários. Saiba como ajustar as configurações de conta e remover essas notificações do Gemini de forma rápida e prática.",
+      "image": "https://image.pollinations.ai/prompt/Minimalist%20graphic%20of%20a%20computer%20screen%20showing%20a%20document%20editor%20interface%2C%20clean%20digital%20aesthetic%2C%20professional%20workspace%20style.%2C%20modern%20tech%20editorial%20illustration%2C%20clean%20composition%2C%20no%20text%2C%20no%20watermark?width=800&height=450&nologo=true",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "publishedAt": "2026-12-30",
+      "tags": [
+        "Google Docs",
+        "IA"
+      ]
+    },
     {
       "id": "radar-2026-12-29-aHR0cHM6Ly",
       "title": "O Futuro da IA: Desenvolvimento Mais Caro e Acesso Democrático em 2027",
@@ -220,19 +233,6 @@
       "tags": [
         "Apple",
         "Inovação"
-      ]
-    },
-    {
-      "id": "radar-2026-12-12-aHR0cHM6Ly",
-      "title": "Google suspende colaboração com a startup de rotulagem de dados Mercor",
-      "summary": "O Google supostamente interrompeu suas operações com a startup de rotulagem de dados Mercor. A decisão aparenta não ter relação com as acusações recentes sobre os negócios da startup na China, mas sinaliza ajustes nas parcerias estratégicas da gigante da tecnologia. O movimento reflete as constantes reestruturações na cadeia de suprimentos de dados para inteligência artificial.",
-      "image": "/images/radar-ia/post-2026-12-12.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "publishedAt": "2026-12-12",
-      "tags": [
-        "Inteligência Artificial",
-        "Google"
       ]
     }
   ]
