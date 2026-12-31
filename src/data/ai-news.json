@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-30T15:46:43.336Z",
+  "updatedAt": "2026-12-31T15:51:48.419Z",
   "posts": [
+    {
+      "id": "radar-2026-12-31-aHR0cHM6Ly",
+      "title": "Copenhague lidera a descarbonização no transporte marítimo global",
+      "summary": "Copenhague está transformando a indústria naval ao implementar soluções elétricas e sustentáveis para reduzir suas emissões, que representam 57% do total nacional. A iniciativa dinamarquesa define um novo padrão tecnológico para mitigar o impacto ambiental em um dos setores mais poluentes do mundo.",
+      "image": "/images/radar-ia/post-2026-12-31.jpg",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "Sustentabilidade",
+        "Tecnologia Naval"
+      ]
+    },
     {
       "id": "radar-2026-12-30-aHR0cHM6Ly",
       "title": "Como desativar as sugestões do Gemini no Google Docs",
@@ -220,19 +233,6 @@
       "tags": [
         "Oracle",
         "Inteligência Artificial"
-      ]
-    },
-    {
-      "id": "radar-2026-12-13-aHR0cHM6Ly",
-      "title": "Apple prepara óculos inteligentes e novos iPhones para marcar 20 anos do dispositivo",
-      "summary": "Para comemorar as duas décadas do iPhone em 2027, a Apple planeja lançar uma grande variedade de novos produtos no mercado. Entre os destaques esperados estão os seus primeiros óculos inteligentes e uma linha renovada de smartphones. A estratégia promete expandir o ecossistema da empresa com dispositivos focados no futuro da tecnologia pessoal.",
-      "image": "/images/radar-ia/post-2026-12-13.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "publishedAt": "2026-12-13",
-      "tags": [
-        "Apple",
-        "Inovação"
       ]
     }
   ]
