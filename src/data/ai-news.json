@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-31T15:51:48.419Z",
+  "updatedAt": "2027-01-01T16:12:06.870Z",
   "posts": [
+    {
+      "id": "radar-2026-12-31-aHR0cHM6Ly",
+      "title": "A Nova Fronteira: IA Descobre Conceitos Matemáticos Inéditos",
+      "summary": "Inteligências artificiais estão superando os limites da lógica humana ao desenvolver novas formas de matemática que desafiam até mesmo os maiores especialistas. Essa capacidade demonstra que os modelos atuais já são capazes de gerar descobertas originais e complexas de forma autônoma.",
+      "image": "/images/radar-ia/post-2026-12-31.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "2026-12-31",
+      "tags": [
+        "Inteligência Artificial",
+        "Inovação Tecnológica"
+      ]
+    },
     {
       "id": "radar-2026-12-31-aHR0cHM6Ly",
       "title": "Copenhague lidera a descarbonização no transporte marítimo global",
@@ -219,19 +232,6 @@
       "publishedAt": "2026-12-15",
       "tags": [
         "Cibersegurança",
-        "Inteligência Artificial"
-      ]
-    },
-    {
-      "id": "radar-2026-12-15-aHR0cHM6Ly",
-      "title": "Oracle desafia céticos da IA e garante financiamento até 2030",
-      "summary": "A Oracle ignorou o ceticismo do mercado e afirmou que seus planos de expansão em infraestrutura de inteligência artificial estão totalmente financiados até 2030. No entanto, os dados financeiros da empresa ainda mostram o desafio de equilibrar os altos investimentos de capital com a receita efetiva. A estratégia reforça uma aposta agressiva de longo prazo da gigante da tecnologia na corrida da IA.",
-      "image": "/images/radar-ia/post-2026-12-15.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "publishedAt": "2026-12-15",
-      "tags": [
-        "Oracle",
         "Inteligência Artificial"
       ]
     }
