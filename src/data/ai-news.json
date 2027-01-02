@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-01T16:12:06.870Z",
+  "updatedAt": "2027-01-02T14:55:30.692Z",
   "posts": [
+    {
+      "id": "radar-2027-01-01-aHR0cHM6Ly",
+      "title": "Cansado do seu feed? Veja como retomar o controle das redes sociais",
+      "summary": "Abandonar as redes sociais nem sempre é uma opção prática, mas é possível transformar totalmente a sua experiência digital sem precisar sair delas. Com ajustes estratégicos de configuração e curadoria consciente de conteúdo, você pode personalizar seu feed para torná-lo útil e agradável novamente.",
+      "image": "/images/radar-ia/post-2027-01-01.jpg",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "2027-01-01",
+      "tags": [
+        "Redes Sociais",
+        "Bem-estar Digital"
+      ]
+    },
     {
       "id": "radar-2026-12-31-aHR0cHM6Ly",
       "title": "A Nova Fronteira: IA Descobre Conceitos Matemáticos Inéditos",
@@ -220,19 +233,6 @@
       "tags": [
         "Inteligência Artificial",
         "Cibersegurança"
-      ]
-    },
-    {
-      "id": "radar-2026-12-15-aHR0cHM6Ly",
-      "title": "Allstate confirma que apagão massivo nos sistemas foi causado por ciberataques com IA",
-      "summary": "A gigante dos seguros Allstate revelou que a recente e massiva interrupção em seus sistemas foi provocada por ciberataques impulsionados por inteligência artificial. A empresa informou que ainda investiga a extensão total do incidente, mas destacou que não espera um impacto financeiro relevante.",
-      "image": "/images/radar-ia/post-2026-12-15.jpg",
-      "source": "AI News & Artificial Intelligence | TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "publishedAt": "2026-12-15",
-      "tags": [
-        "Cibersegurança",
-        "Inteligência Artificial"
       ]
     }
   ]
